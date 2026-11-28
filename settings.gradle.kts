@@ -11,6 +11,7 @@ pluginManagement {
         maven("https://repo.polyfrost.cc/releases")
         maven("https://repo.polyfrost.org/releases")
         maven("https://repo.essential.gg/repository/maven-public/")
+        maven("https://repo.essential.gg/repository/maven-releases/")
     }
     resolutionStrategy {
         eachPlugin {
