@@ -72,6 +72,7 @@ loom {
     @Suppress("UnstableApiUsage")
     mixin {
         defaultRefmapName.set("mixins.$modid.refmap.json")
+        useLegacyMixinAp.set(true)
     }
 }
 
