@@ -1,5 +1,6 @@
 pluginManagement {
     repositories {
+        maven("https://repo.essential.gg/repository/maven-public")
         mavenCentral()
         gradlePluginPortal()
         maven("https://oss.sonatype.org/content/repositories/snapshots")
@@ -8,10 +9,6 @@ pluginManagement {
         maven("https://maven.minecraftforge.net/")
         maven("https://repo.spongepowered.org/maven/")
         maven("https://repo.sk1er.club/repository/maven-releases/")
-        maven("https://repo.polyfrost.cc/releases")
-        maven("https://repo.polyfrost.org/releases")
-        maven("https://repo.essential.gg/repository/maven-public/")
-        maven("https://repo.essential.gg/repository/maven-releases/")
     }
     resolutionStrategy {
         eachPlugin {
@@ -22,4 +19,8 @@ pluginManagement {
     }
 }
 
-rootProject.name = "Kamakaze"
+plugins {
+    id("org.gradle.toolchains.foojay-resolver-convention") version("1.0.0")
+}
+
+rootProject.name = "kamakaze"
