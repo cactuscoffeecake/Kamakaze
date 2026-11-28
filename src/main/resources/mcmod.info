@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "kamakaze",
+    "name": "Kamakaze",
+    "description": "Change the size, position, rotation and swing speed of your held item.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "authorList": ["YourNameHere"]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.6",
+  "package": "kamakaze.mixins",
+  "refmap": "mixins.kamakaze.refmap.json",
+  "client": [
+    "MixinEntityLivingBase",
+    "MixinItemRenderer"
+  ]
+}
