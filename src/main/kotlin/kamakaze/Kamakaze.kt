@@ -12,5 +12,6 @@ class Kamakaze {
     fun preInit(event: FMLPreInitializationEvent) {
         HeldItemConfig.load(File(event.modConfigurationDirectory, "kamakaze.properties"))
         ClientCommandHandler.instance.registerCommand(KamakazeCommand())
+        DirectPing.register() // NEW: turns on the ping display
     }
 }
