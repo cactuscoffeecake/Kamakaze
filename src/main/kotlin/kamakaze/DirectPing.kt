@@ -236,14 +236,17 @@ object DirectPing {
                     InetAddress.getByName(addr.getIP()), addr.getPort(), false
                 )
 
+                var sentAt = 0L
+
                 manager.setNetHandler(object : INetHandlerStatusClient {
                     override fun handleServerInfo(packetIn: S00PacketServerInfo) {
                         // Start the stopwatch only now, so connecting/handshaking is not counted.
-                        manager.sendPacket(C01PacketPing(System.nanoTime()))
+                        sentAt = System.nanoTime()
+                        manager.sendPacket(C01PacketPing(sentAt))
                     }
 
                     override fun handlePong(packetIn: S01PacketPong) {
-                        val ms = Math.round((System.nanoTime() - packetIn.clientTime) / 1_000_000.0)
+                        val ms = Math.round((System.nanoTime() - sentAt) / 1_000_000.0)
                         record(ms, gen)
                         manager.closeChannel(ChatComponentText("done"))
                         busy = false
